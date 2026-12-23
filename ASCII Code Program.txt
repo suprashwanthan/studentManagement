@@ -1,0 +1,28 @@
+package day1;
+
+public class DailyAssgn1_ASCII_Code 
+{
+
+	public static void main(String[] args) 
+	{
+		// TODO Auto-generated method stub
+		char one='A';
+		int value1=(int) one;
+		System.out.println("ASCII value of A = " + value1);
+		
+		char two='a';
+		int value2=(int) two;
+		System.out.println("ASCII value of a = " + value2);
+		
+		char three='0';
+		int value3=(int) three;
+		System.out.println("ASCII value of 0 = " + value3);
+
+		char four='@';
+		int value4=(int) four;
+		System.out.println("ASCII value of @ = " + value4);
+
+
+	}
+
+}
